@@ -1,0 +1,2001 @@
+{
+ "hub": {
+  "title": {
+   "ru": "Услуги по поставкам из Китая для бизнеса | PROVANTRA",
+   "kk": "Бизнеске арналған Қытайдан жеткізу қызметтері | PROVANTRA",
+   "en": "Services for supply from China for business | PROVANTRA"
+  },
+  "desc": {
+   "ru": "Все услуги PROVANTRA: поиск поставщиков, опт, OEM и СТМ, корпоративные подарки, брендирование, логистика, контроль качества.",
+   "kk": "PROVANTRA барлық қызметтері: жеткізушілерді іздеу, көтерме, OEM және СТМ, корпоративтік сыйлықтар, брендтеу, логистика, сапа бақылауы.",
+   "en": "All PROVANTRA services: supplier search, wholesale, OEM and private label, corporate gifts, branding, logistics, quality control."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Все направления",
+     "kk": "Барлық бағыттар",
+     "en": "All services"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Поиск поставщиков",
+       "kk": "Жеткізушілерді іздеу",
+       "en": "Supplier search"
+      },
+      "p": {
+       "ru": "Открыть страницу услуги.",
+       "kk": "Қызмет бетін ашу.",
+       "en": "Open the service page."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Оптовые поставки",
+       "kk": "Көтерме жеткізілімдер",
+       "en": "Wholesale supply"
+      },
+      "p": {
+       "ru": "Открыть страницу услуги.",
+       "kk": "Қызмет бетін ашу.",
+       "en": "Open the service page."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "OEM и СТМ",
+       "kk": "OEM және СТМ",
+       "en": "OEM and Private Label"
+      },
+      "p": {
+       "ru": "Открыть страницу услуги.",
+       "kk": "Қызмет бетін ашу.",
+       "en": "Open the service page."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Корпоративные подарки",
+       "kk": "Корпоративтік сыйлықтар",
+       "en": "Corporate gifts"
+      },
+      "p": {
+       "ru": "Открыть страницу услуги.",
+       "kk": "Қызмет бетін ашу.",
+       "en": "Open the service page."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Брендирование",
+       "kk": "Брендтеу",
+       "en": "Branding"
+      },
+      "p": {
+       "ru": "Открыть страницу услуги.",
+       "kk": "Қызмет бетін ашу.",
+       "en": "Open the service page."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      },
+      "p": {
+       "ru": "Открыть страницу услуги.",
+       "kk": "Қызмет бетін ашу.",
+       "en": "Open the service page."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      },
+      "p": {
+       "ru": "Открыть страницу услуги.",
+       "kk": "Қызмет бетін ашу.",
+       "en": "Open the service page."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Таможня и сертификация",
+       "kk": "Кеден және сертификаттау",
+       "en": "Customs and certification"
+      },
+      "p": {
+       "ru": "Открыть страницу услуги.",
+       "kk": "Қызмет бетін ашу.",
+       "en": "Open the service page."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "oem"
+   }
+  ],
+  "crumb": {
+   "ru": "Услуги по поставкам из Китая для бизнеса",
+   "kk": "Бизнеске арналған Қытайдан жеткізу қызметтері",
+   "en": "Services for supply from China for business"
+  },
+  "eyebrow": {
+   "ru": "Услуги",
+   "kk": "Қызметтер",
+   "en": "Services"
+  },
+  "h1": {
+   "ru": "Услуги PROVANTRA: комплексные поставки из Китая",
+   "kk": "PROVANTRA қызметтері: Қытайдан кешенді жеткізілімдер",
+   "en": "PROVANTRA services: comprehensive supply from China"
+  },
+  "lead": {
+   "ru": "От поиска производителя до доставки в Казахстан — выберите нужную услугу.",
+   "kk": "Өндірушіні іздеуден Қазақстанға жеткізуге дейін — қажетті қызметті таңдаңыз.",
+   "en": "From finding a manufacturer to delivery to Kazakhstan — choose the service you need."
+  }
+ },
+ "china-sourcing": {
+  "title": {
+   "ru": "Поиск производителей и поставщиков в Китае | PROVANTRA",
+   "kk": "Қытайдағы өндірушілер мен жеткізушілерді іздеу | PROVANTRA",
+   "en": "Finding manufacturers and suppliers in China | PROVANTRA"
+  },
+  "desc": {
+   "ru": "Поиск производителей и поставщиков в Китае под ваш запрос: проверка, сравнение предложений, закупка и доставка в Казахстан.",
+   "kk": "Сұрауыңыз бойынша Қытайдағы өндірушілер мен жеткізушілерді іздеу: тексеру, ұсыныстарды салыстыру, сатып алу және Қазақстанға жеткізу.",
+   "en": "Finding manufacturers and suppliers in China for your request: verification, comparison of offers, purchasing and delivery to Kazakhstan."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Что мы делаем",
+     "kk": "Біз не істейміз",
+     "en": "What we do"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Поиск по запросу",
+       "kk": "Сұрау бойынша іздеу",
+       "en": "Search by request"
+      },
+      "p": {
+       "ru": "Принимаем описание, фото или ТЗ и подбираем подходящие предложения.",
+       "kk": "Сипаттаманы, фотоны немесе ТТ қабылдап, қолайлы ұсыныстарды іріктейміз.",
+       "en": "We take a description, photo or specification and select suitable offers."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Сравнение предложений",
+       "kk": "Ұсыныстарды салыстыру",
+       "en": "Comparing offers"
+      },
+      "p": {
+       "ru": "Сопоставляем цены, условия, сроки и минимальные партии.",
+       "kk": "Бағаларды, шарттарды, мерзімдер мен ең аз партияларды салыстырамыз.",
+       "en": "We compare prices, terms, lead times and minimum batches."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Проверка поставщика",
+       "kk": "Жеткізушіні тексеру",
+       "en": "Supplier verification"
+      },
+      "p": {
+       "ru": "Уточняем профиль и возможности производителя.",
+       "kk": "Өндірушінің бейімі мен мүмкіндіктерін нақтылаймыз.",
+       "en": "We clarify the manufacturer's profile and capabilities."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Закупка",
+       "kk": "Сатып алу",
+       "en": "Purchasing"
+      },
+      "p": {
+       "ru": "Оформляем оптовые и индивидуальные закупки.",
+       "kk": "Көтерме және жеке сатып алуларды рәсімдейміз.",
+       "en": "We handle wholesale and individual purchases."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Образцы",
+       "kk": "Үлгілер",
+       "en": "Samples"
+      },
+      "p": {
+       "ru": "Заказываем образцы до размещения основного заказа.",
+       "kk": "Негізгі тапсырысты орналастырғанға дейін үлгілер тапсырамыз.",
+       "en": "We order samples before placing the main order."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Доставка",
+       "kk": "Жеткізу",
+       "en": "Delivery"
+      },
+      "p": {
+       "ru": "Организуем поставку в Казахстан.",
+       "kk": "Қазақстанға жеткізуді ұйымдастырамыз.",
+       "en": "We organize delivery to Kazakhstan."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "oem"
+   },
+   {
+    "kind": "faq",
+    "title": {
+     "ru": "Частые вопросы",
+     "kk": "Жиі қойылатын сұрақтар",
+     "en": "Frequently asked questions"
+    },
+    "items": [
+     [
+      {
+       "ru": "Как быстро вы рассчитаете стоимость?",
+       "kk": "Құнын қаншалықты тез есептейсіздер?",
+       "en": "How quickly will you calculate the cost?"
+      },
+      {
+       "ru": "Предварительный расчёт готовим после получения заявки: нужны описание задачи, количество и желаемые сроки. Точные сроки назовёт менеджер при обсуждении.",
+       "kk": "Алдын ала есептеуді өтінім алғаннан кейін дайындаймыз: тапсырма сипаттамасы, саны және қалаған мерзімі қажет. Нақты мерзімді менеджер талқылау кезінде айтады.",
+       "en": "We prepare a preliminary estimate after receiving your request: we need a task description, quantity and desired timeline. The manager will name exact deadlines during discussion."
+      }
+     ],
+     [
+      {
+       "ru": "Работаете ли вы по всему Казахстану?",
+       "kk": "Бүкіл Қазақстан бойынша жұмыс істейсіздер ме?",
+       "en": "Do you work across all of Kazakhstan?"
+      },
+      {
+       "ru": "Да, организуем поставки с доставкой в Алматы и другие регионы Казахстана.",
+       "kk": "Иә, Алматыға және Қазақстанның басқа өңірлеріне жеткізумен жабдықтауды ұйымдастырамыз.",
+       "en": "Yes, we organize supply with delivery to Almaty and other regions of Kazakhstan."
+      }
+     ],
+     [
+      {
+       "ru": "Можно ли заказать товар под своим брендом?",
+       "kk": "Тауарды өз брендім астында тапсырыс беруге бола ма?",
+       "en": "Can I order products under my own brand?"
+      },
+      {
+       "ru": "Да. Мы организуем OEM-производство и создание СТМ: от подбора завода до поставки готовой партии. Подробности на странице «OEM и СТМ».",
+       "kk": "Иә. OEM-өндірісті және СТМ жасауды ұйымдастырамыз: зауытты таңдаудан дайын партияны жеткізуге дейін. Толығырақ «OEM және СТМ» бетінде.",
+       "en": "Yes. We organize OEM manufacturing and private label creation: from choosing a factory to delivering the finished batch. Details are on the \"OEM and Private Label\" page."
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "also",
+    "title": {
+     "ru": "Смотрите также",
+     "kk": "Сондай-ақ қараңыз",
+     "en": "See also"
+    },
+    "links": [
+     [
+      {
+       "ru": "/services/oem-private-label/",
+       "kk": "/kk/services/oem-private-label/",
+       "en": "/en/services/oem-private-label/"
+      },
+      {
+       "ru": "OEM и СТМ",
+       "kk": "OEM және СТМ",
+       "en": "OEM and Private Label"
+      }
+     ],
+     [
+      {
+       "ru": "/services/quality-control/",
+       "kk": "/kk/services/quality-control/",
+       "en": "/en/services/quality-control/"
+      },
+      {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      }
+     ],
+     [
+      {
+       "ru": "/services/china-logistics/",
+       "kk": "/kk/services/china-logistics/",
+       "en": "/en/services/china-logistics/"
+      },
+      {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      }
+     ]
+    ]
+   }
+  ],
+  "crumb": {
+   "ru": "Поиск производителей и поставщиков в Китае",
+   "kk": "Қытайдағы өндірушілер мен жеткізушілерді іздеу",
+   "en": "Finding manufacturers and suppliers in China"
+  },
+  "eyebrow": {
+   "ru": "Поиск и закупка",
+   "kk": "Іздеу және сатып алу",
+   "en": "Search and purchasing"
+  },
+  "h1": {
+   "ru": "Поиск поставщиков и производителей в Китае",
+   "kk": "Қытайдағы жеткізушілер мен өндірушілерді іздеу",
+   "en": "Finding suppliers and manufacturers in China"
+  },
+  "lead": {
+   "ru": "Находим производителей и поставщиков под ваш товар, сравниваем предложения и организуем закупку: оптовую или индивидуальную.",
+   "kk": "Тауарыңызға өндірушілер мен жеткізушілерді табамыз, ұсыныстарды салыстырамыз және сатып алуды ұйымдастырамыз: көтерме немесе жеке.",
+   "en": "We find manufacturers and suppliers for your product, compare offers and organize purchasing, wholesale or individual."
+  }
+ },
+ "wholesale-supply": {
+  "title": {
+   "ru": "Оптовые поставки из Китая в Казахстан | PROVANTRA",
+   "kk": "Қытайдан Қазақстанға көтерме жеткізілімдер | PROVANTRA",
+   "en": "Wholesale supply from China to Kazakhstan | PROVANTRA"
+  },
+  "desc": {
+   "ru": "Оптовые поставки из Китая для бизнеса: закупка у производителей, контроль качества, логистика и документы для Казахстана.",
+   "kk": "Бизнеске арналған Қытайдан көтерме жеткізілімдер: өндірушілерден сатып алу, сапа бақылауы, логистика және Қазақстанға арналған құжаттар.",
+   "en": "Wholesale supply from China for business: purchasing from manufacturers, quality control, logistics and documents for Kazakhstan."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Как устроены оптовые поставки",
+     "kk": "Көтерме жеткізілімдер қалай ұйымдастырылған",
+     "en": "How wholesale supply works"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Закупка у производителей",
+       "kk": "Өндірушілерден сатып алу",
+       "en": "Buying from manufacturers"
+      },
+      "p": {
+       "ru": "Работаем с заводами и поставщиками под ваши объёмы.",
+       "kk": "Көлемдеріңізге сай зауыттармен және жеткізушілермен жұмыс істейміз.",
+       "en": "We work with factories and suppliers for your volumes."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Фиксация условий",
+       "kk": "Шарттарды бекіту",
+       "en": "Fixing the terms"
+      },
+      "p": {
+       "ru": "Согласуем цену, сроки, упаковку и спецификацию.",
+       "kk": "Бағаны, мерзімді, қаптаманы және спецификацияны келісеміз.",
+       "en": "We agree price, timeline, packaging and specification."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Контроль перед отгрузкой",
+       "kk": "Жөнелтер алдындағы бақылау",
+       "en": "Pre-shipment control"
+      },
+      "p": {
+       "ru": "Проверяем партию в Китае.",
+       "kk": "Партияны Қытайда тексереміз.",
+       "en": "We inspect the batch in China."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Логистика и документы",
+       "kk": "Логистика және құжаттар",
+       "en": "Logistics and documents"
+      },
+      "p": {
+       "ru": "Организуем доставку и сопровождение документов.",
+       "kk": "Жеткізуді және құжаттарды сүйемелдеуді ұйымдастырамыз.",
+       "en": "We organize delivery and document support."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "oem"
+   },
+   {
+    "kind": "faq",
+    "title": {
+     "ru": "Частые вопросы",
+     "kk": "Жиі қойылатын сұрақтар",
+     "en": "Frequently asked questions"
+    },
+    "items": [
+     [
+      {
+       "ru": "Как быстро вы рассчитаете стоимость?",
+       "kk": "Құнын қаншалықты тез есептейсіздер?",
+       "en": "How quickly will you calculate the cost?"
+      },
+      {
+       "ru": "Предварительный расчёт готовим после получения заявки: нужны описание задачи, количество и желаемые сроки. Точные сроки назовёт менеджер при обсуждении.",
+       "kk": "Алдын ала есептеуді өтінім алғаннан кейін дайындаймыз: тапсырма сипаттамасы, саны және қалаған мерзімі қажет. Нақты мерзімді менеджер талқылау кезінде айтады.",
+       "en": "We prepare a preliminary estimate after receiving your request: we need a task description, quantity and desired timeline. The manager will name exact deadlines during discussion."
+      }
+     ],
+     [
+      {
+       "ru": "Работаете ли вы по всему Казахстану?",
+       "kk": "Бүкіл Қазақстан бойынша жұмыс істейсіздер ме?",
+       "en": "Do you work across all of Kazakhstan?"
+      },
+      {
+       "ru": "Да, организуем поставки с доставкой в Алматы и другие регионы Казахстана.",
+       "kk": "Иә, Алматыға және Қазақстанның басқа өңірлеріне жеткізумен жабдықтауды ұйымдастырамыз.",
+       "en": "Yes, we organize supply with delivery to Almaty and other regions of Kazakhstan."
+      }
+     ],
+     [
+      {
+       "ru": "Можно ли заказать товар под своим брендом?",
+       "kk": "Тауарды өз брендім астында тапсырыс беруге бола ма?",
+       "en": "Can I order products under my own brand?"
+      },
+      {
+       "ru": "Да. Мы организуем OEM-производство и создание СТМ: от подбора завода до поставки готовой партии. Подробности на странице «OEM и СТМ».",
+       "kk": "Иә. OEM-өндірісті және СТМ жасауды ұйымдастырамыз: зауытты таңдаудан дайын партияны жеткізуге дейін. Толығырақ «OEM және СТМ» бетінде.",
+       "en": "Yes. We organize OEM manufacturing and private label creation: from choosing a factory to delivering the finished batch. Details are on the \"OEM and Private Label\" page."
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "also",
+    "title": {
+     "ru": "Смотрите также",
+     "kk": "Сондай-ақ қараңыз",
+     "en": "See also"
+    },
+    "links": [
+     [
+      {
+       "ru": "/services/oem-private-label/",
+       "kk": "/kk/services/oem-private-label/",
+       "en": "/en/services/oem-private-label/"
+      },
+      {
+       "ru": "OEM и СТМ",
+       "kk": "OEM және СТМ",
+       "en": "OEM and Private Label"
+      }
+     ],
+     [
+      {
+       "ru": "/services/quality-control/",
+       "kk": "/kk/services/quality-control/",
+       "en": "/en/services/quality-control/"
+      },
+      {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      }
+     ],
+     [
+      {
+       "ru": "/services/china-logistics/",
+       "kk": "/kk/services/china-logistics/",
+       "en": "/en/services/china-logistics/"
+      },
+      {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      }
+     ]
+    ]
+   }
+  ],
+  "crumb": {
+   "ru": "Оптовые поставки из Китая в Казахстан",
+   "kk": "Қытайдан Қазақстанға көтерме жеткізілімдер",
+   "en": "Wholesale supply from China to Kazakhstan"
+  },
+  "eyebrow": {
+   "ru": "Опт",
+   "kk": "Көтерме",
+   "en": "Wholesale"
+  },
+  "h1": {
+   "ru": "Оптовые поставки из Китая в Казахстан",
+   "kk": "Қытайдан Қазақстанға көтерме жеткізілімдер",
+   "en": "Wholesale supply from China to Kazakhstan"
+  },
+  "lead": {
+   "ru": "Регулярные и разовые оптовые закупки у производителей с контролем качества и доставкой до вашего склада.",
+   "kk": "Өндірушілерден сапа бақылауымен және қоймаңызға дейін жеткізумен тұрақты және бір реттік көтерме сатып алулар.",
+   "en": "Regular and one-off wholesale purchases from manufacturers with quality control and delivery to your warehouse."
+  }
+ },
+ "oem-private-label": {
+  "title": {
+   "ru": "OEM-производство и создание СТМ в Китае под ключ | PROVANTRA",
+   "kk": "Қытайда OEM-өндіріс және СТМ жасау, толық циклмен | PROVANTRA",
+   "en": "Turnkey OEM manufacturing and private label creation in China | PROVANTRA"
+  },
+  "desc": {
+   "ru": "OEM производство в Китае, СТМ под ключ и Private Label China: подбор завода, образцы, брендирование, контроль качества и доставка в Казахстан.",
+   "kk": "Қытайдағы OEM өндіріс, толық циклмен СТМ және Private Label China: зауыт таңдау, үлгілер, брендтеу, сапа бақылауы және Қазақстанға жеткізу.",
+   "en": "OEM manufacturing in China, turnkey private label and Private Label China: factory selection, samples, branding, quality control and delivery to Kazakhstan."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "OEM, Private Label (СТМ) и ODM: в чём разница",
+     "kk": "OEM, Private Label (СТМ) және ODM: айырмашылығы неде",
+     "en": "OEM, Private Label and ODM: what is the difference"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "OEM",
+       "kk": "OEM",
+       "en": "OEM"
+      },
+      "p": {
+       "ru": "Производство по требованиям и спецификациям заказчика: вы задаёте характеристики, материалы и чертежи, завод изготавливает продукт.",
+       "kk": "Тапсырыс беруші талаптары мен ерекшеліктері бойынша өндіру: сіз сипаттамаларды, материалдар мен сызбаларды беріп, зауыт өнімді жасайды.",
+       "en": "Production to the customer's requirements and specifications: you set the characteristics, materials and drawings, and the factory makes the product."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Private Label / СТМ",
+       "kk": "Private Label / СТМ",
+       "en": "Private Label"
+      },
+      "p": {
+       "ru": "Выпуск продукции под торговой маркой заказчика: продукт, упаковка и маркировка работают на ваш бренд.",
+       "kk": "Тапсырыс берушінің сауда маркасымен өнім шығару: өнім, қаптама және таңбалау сіздің брендіңізге жұмыс істейді.",
+       "en": "Products released under the customer's own brand: the product, packaging and labeling all work for your brand."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "ODM",
+       "kk": "ODM",
+       "en": "ODM"
+      },
+      "p": {
+       "ru": "Продукт разрабатывает и производит сам производитель, при этом его можно адаптировать под заказчика: логотип, цвет, упаковка, отдельные параметры.",
+       "kk": "Өнімді өндірушінің өзі әзірлеп шығарады, сонымен бірге оны тапсырыс берушіге бейімдеуге болады: логотип, түс, қаптама, жекелеген параметрлер.",
+       "en": "The manufacturer develops and produces the product itself, and it can be adapted for the customer: logo, color, packaging, individual parameters."
+      },
+      "href": null
+     }
+    ],
+    "notes": [
+     {
+      "text": {
+       "ru": "Часто эти форматы комбинируются. Мы поможем выбрать подходящий под ваш бюджет, тираж и сроки.",
+       "kk": "Бұл форматтар жиі біріктіріледі. Бюджетіңізге, тиражыңызға және мерзіміңізге сәйкес форматты таңдауға көмектесеміз.",
+       "en": "These formats are often combined. We will help you choose the one that fits your budget, volume and timeline."
+      }
+     }
+    ]
+   },
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Что входит в OEM и СТМ под ключ",
+     "kk": "OEM және СТМ толық циклге не кіреді",
+     "en": "What turnkey OEM and Private Label includes"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Поиск завода под требования",
+       "kk": "Талаптарға сай зауыт іздеу",
+       "en": "Finding a factory for your requirements"
+      },
+      "p": {
+       "ru": "Подбираем производителей, проверяем профиль и возможности, запрашиваем коммерческие предложения.",
+       "kk": "Өндірушілерді іріктейміз, бейімі мен мүмкіндіктерін тексереміз, коммерциялық ұсыныстар сұраймыз.",
+       "en": "We select manufacturers, check their profile and capabilities, and request commercial offers."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Разработка продукта вместе с заводом",
+       "kk": "Өнімді зауытпен бірге әзірлеу",
+       "en": "Developing the product together with the factory"
+      },
+      "p": {
+       "ru": "Формулируем задачу, участвуем в обсуждении конструкции и функциональности.",
+       "kk": "Тапсырманы тұжырымдаймыз, құрылым мен функционалды талқылауға қатысамыз.",
+       "en": "We formulate the task and take part in discussing design and functionality."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Согласование технических характеристик",
+       "kk": "Техникалық сипаттамаларды келісу",
+       "en": "Agreeing technical specifications"
+      },
+      "p": {
+       "ru": "Фиксируем ТЗ, допуски и требования к качеству в спецификации.",
+       "kk": "ТТ, рұқсат ауытқуларын және сапа талаптарын спецификацияда бекітеміз.",
+       "en": "We record the specification, tolerances and quality requirements in the spec."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Подбор материалов и компонентов",
+       "kk": "Материалдар мен құрамдастарды таңдау",
+       "en": "Selecting materials and components"
+      },
+      "p": {
+       "ru": "Сравниваем варианты по цене, качеству и доступности.",
+       "kk": "Нұсқаларды бағасы, сапасы және қолжетімділігі бойынша салыстырамыз.",
+       "en": "We compare options by price, quality and availability."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Дизайн и упаковка",
+       "kk": "Дизайн және қаптама",
+       "en": "Design and packaging"
+      },
+      "p": {
+       "ru": "Разрабатываем или согласуем дизайн продукта и упаковки, готовим макеты для производства.",
+       "kk": "Өнім мен қаптама дизайнын әзірлейміз немесе келісеміз, өндіріске арналған макеттер дайындаймыз.",
+       "en": "We develop or agree the design of the product and packaging and prepare layouts for production."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Нанесение логотипа",
+       "kk": "Логотип түсіру",
+       "en": "Logo application"
+      },
+      "p": {
+       "ru": "Выбираем способ нанесения и согласуем размещение логотипа.",
+       "kk": "Түсіру тәсілін таңдаймыз және логотип орналасуын келісеміз.",
+       "en": "We choose the application method and agree on logo placement."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Изготовление образцов",
+       "kk": "Үлгілер жасау",
+       "en": "Making samples"
+      },
+      "p": {
+       "ru": "Заказываем образцы до запуска серии, организуем их получение.",
+       "kk": "Серия іске қосылғанға дейін үлгілер тапсырамыз, оларды алуды ұйымдастырамыз.",
+       "en": "We order samples before the production run and arrange their delivery."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Согласование образцов",
+       "kk": "Үлгілерді келісу",
+       "en": "Sample approval"
+      },
+      "p": {
+       "ru": "Образец утверждается вами до серийного производства; замечания передаём заводу.",
+       "kk": "Үлгіні сериялық өндіріске дейін сіз бекітесіз; ескертулерді зауытқа жеткіземіз.",
+       "en": "You approve the sample before serial production; we pass comments to the factory."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Контроль качества производства",
+       "kk": "Өндіріс сапасын бақылау",
+       "en": "Production quality control"
+      },
+      "p": {
+       "ru": "Проверяем продукцию в Китае до отгрузки.",
+       "kk": "Өнімді Қытайда жөнелтуге дейін тексереміз.",
+       "en": "We inspect products in China before shipment."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Организация поставки",
+       "kk": "Жеткізуді ұйымдастыру",
+       "en": "Delivery organization"
+      },
+      "p": {
+       "ru": "Оформляем доставку готовой партии в Казахстан.",
+       "kk": "Дайын партияны Қазақстанға жеткізуді рәсімдейміз.",
+       "en": "We arrange delivery of the finished batch to Kazakhstan."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Как строится работа",
+     "kk": "Жұмыс қалай құрылады",
+     "en": "How the work is organized"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "1. Бриф",
+       "kk": "1. Бриф",
+       "en": "1. Brief"
+      },
+      "p": {
+       "ru": "Фиксируем задачу, тираж, бюджет и сроки.",
+       "kk": "Тапсырманы, тиражды, бюджетті және мерзімді бекітеміз.",
+       "en": "We record the task, volume, budget and timeline."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "2. Завод и образец",
+       "kk": "2. Зауыт және үлгі",
+       "en": "2. Factory and sample"
+      },
+      "p": {
+       "ru": "Подбираем завод, согласуем спецификацию и образцы.",
+       "kk": "Зауытты таңдаймыз, спецификация мен үлгілерді келісеміз.",
+       "en": "We select a factory and agree the specification and samples."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "3. Серия и контроль",
+       "kk": "3. Серия және бақылау",
+       "en": "3. Production run and control"
+      },
+      "p": {
+       "ru": "Запускаем производство, контролируем качество.",
+       "kk": "Өндірісті іске қосамыз, сапаны бақылаймыз.",
+       "en": "We launch production and control quality."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "4. Доставка",
+       "kk": "4. Жеткізу",
+       "en": "4. Delivery"
+      },
+      "p": {
+       "ru": "Организуем поставку в Казахстан.",
+       "kk": "Қазақстанға жеткізуді ұйымдастырамыз.",
+       "en": "We organize delivery to Kazakhstan."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Кому подходит",
+     "kk": "Кімге қолайлы",
+     "en": "Who it is for"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Ритейл и e-commerce",
+       "kk": "Ритейл және e-commerce",
+       "en": "Retail and e-commerce"
+      },
+      "p": {
+       "ru": "Собственная торговая марка для магазинов и маркетплейсов.",
+       "kk": "Дүкендер мен маркетплейстерге арналған жеке сауда маркасы.",
+       "en": "Your own brand for stores and marketplaces."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Производственные и торговые компании",
+       "kk": "Өндірістік және сауда компаниялары",
+       "en": "Manufacturing and trading companies"
+      },
+      "p": {
+       "ru": "Продукция по вашим спецификациям.",
+       "kk": "Сіздің спецификацияларыңыз бойынша өнім.",
+       "en": "Products to your specifications."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Бизнес-заказчики и госорганизации",
+       "kk": "Бизнес-тапсырыс берушілер және мемлекеттік ұйымдар",
+       "en": "Business customers and government organizations"
+      },
+      "p": {
+       "ru": "Брендированная продукция и серийные заказы по ТЗ.",
+       "kk": "Брендтелген өнім және ТТ бойынша сериялық тапсырыстар.",
+       "en": "Branded products and serial orders to specification."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "faq",
+    "title": {
+     "ru": "Частые вопросы",
+     "kk": "Жиі қойылатын сұрақтар",
+     "en": "Frequently asked questions"
+    },
+    "items": [
+     [
+      {
+       "ru": "Чем OEM отличается от СТМ?",
+       "kk": "OEM СТМ-нен несімен ерекшеленеді?",
+       "en": "How does OEM differ from private label?"
+      },
+      {
+       "ru": "OEM — это производство по вашим спецификациям. СТМ (Private Label) — выпуск продукции под вашей торговой маркой. Форматы можно сочетать.",
+       "kk": "OEM — сіздің спецификацияларыңыз бойынша өндіру. СТМ (Private Label) — сіздің сауда маркаңыз астында өнім шығару. Форматтарды біріктіруге болады.",
+       "en": "OEM is production to your specifications. Private Label is releasing products under your own brand. The formats can be combined."
+      }
+     ],
+     [
+      {
+       "ru": "Нужен ли свой дизайн продукта?",
+       "kk": "Өнімнің өз дизайны керек пе?",
+       "en": "Do I need my own product design?"
+      },
+      {
+       "ru": "Не обязательно. Можно взять готовое решение завода (ODM) и адаптировать его под вашу марку.",
+       "kk": "Міндетті емес. Зауыттың дайын шешімін (ODM) алып, оны өз маркаңызға бейімдеуге болады.",
+       "en": "Not necessarily. You can take a ready-made factory solution (ODM) and adapt it to your brand."
+      }
+     ],
+     [
+      {
+       "ru": "Можно ли получить образец до серии?",
+       "kk": "Серияға дейін үлгі алуға бола ма?",
+       "en": "Can I get a sample before the production run?"
+      },
+      {
+       "ru": "Да, образцы изготавливаются и согласуются до серийного производства.",
+       "kk": "Иә, үлгілер сериялық өндіріске дейін жасалады және келісіледі.",
+       "en": "Yes, samples are made and approved before serial production."
+      }
+     ],
+     [
+      {
+       "ru": "Какой минимальный тираж?",
+       "kk": "Ең аз тираж қандай?",
+       "en": "What is the minimum order quantity?"
+      },
+      {
+       "ru": "Он зависит от товара и завода и определяется на этапе запроса. Укажите примерный объём в заявке.",
+       "kk": "Ол тауарға және зауытқа байланысты және сұрау кезеңінде анықталады. Өтінімде шамамен көлемді көрсетіңіз.",
+       "en": "It depends on the product and the factory and is determined at the request stage. Please state the approximate volume in your request."
+      }
+     ],
+     [
+      {
+       "ru": "Кто контролирует качество?",
+       "kk": "Сапаны кім бақылайды?",
+       "en": "Who controls quality?"
+      },
+      {
+       "ru": "Контроль качества производства организуем мы, в Китае, до отгрузки.",
+       "kk": "Өндіріс сапасын бақылауды біз Қытайда жөнелтуге дейін ұйымдастырамыз.",
+       "en": "We organize production quality control in China, before shipment."
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "also",
+    "title": {
+     "ru": "Смотрите также",
+     "kk": "Сондай-ақ қараңыз",
+     "en": "See also"
+    },
+    "links": [
+     [
+      {
+       "ru": "/services/china-sourcing/",
+       "kk": "/kk/services/china-sourcing/",
+       "en": "/en/services/china-sourcing/"
+      },
+      {
+       "ru": "Поиск поставщиков",
+       "kk": "Жеткізушілерді іздеу",
+       "en": "Supplier search"
+      }
+     ],
+     [
+      {
+       "ru": "/services/branded-products/",
+       "kk": "/kk/services/branded-products/",
+       "en": "/en/services/branded-products/"
+      },
+      {
+       "ru": "Брендирование",
+       "kk": "Брендтеу",
+       "en": "Branding"
+      }
+     ],
+     [
+      {
+       "ru": "/services/quality-control/",
+       "kk": "/kk/services/quality-control/",
+       "en": "/en/services/quality-control/"
+      },
+      {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      }
+     ],
+     [
+      {
+       "ru": "/services/china-logistics/",
+       "kk": "/kk/services/china-logistics/",
+       "en": "/en/services/china-logistics/"
+      },
+      {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      }
+     ]
+    ]
+   }
+  ],
+  "crumb": {
+   "ru": "OEM-производство и создание СТМ в Китае",
+   "kk": "Қытайда OEM-өндіріс және СТМ жасау",
+   "en": "OEM manufacturing and private label creation in China"
+  },
+  "eyebrow": {
+   "ru": "OEM · Private Label · СТМ · ODM",
+   "kk": "OEM · Private Label · СТМ · ODM",
+   "en": "OEM · Private Label · ODM"
+  },
+  "h1": {
+   "ru": "OEM-производство и создание СТМ в Китае",
+   "kk": "Қытайда OEM-өндіріс және СТМ жасау",
+   "en": "OEM manufacturing and private label creation in China"
+  },
+  "lead": {
+   "ru": "OEM заводы Китай, собственная торговая марка и производство под собственным брендом: ведём проект от поиска завода до поставки готовой продукции.",
+   "kk": "Қытайдағы OEM зауыттары, жеке сауда маркасы және өз брендімен өндіріс: жобаны зауыт іздеуден дайын өнімді жеткізуге дейін жүргіземіз.",
+   "en": "OEM factories in China, your own brand and production under your own label: we manage the project from finding a factory to delivering finished products."
+  }
+ },
+ "corporate-gifts": {
+  "title": {
+   "ru": "Корпоративные подарки из Китая оптом | PROVANTRA",
+   "kk": "Қытайдан көтерме корпоративтік сыйлықтар | PROVANTRA",
+   "en": "Wholesale corporate gifts from China | PROVANTRA"
+  },
+  "desc": {
+   "ru": "Корпоративные подарки и бизнес-сувениры из Китая оптом с логотипом: подбор, образцы, тираж и доставка по Казахстану.",
+   "kk": "Логотипі бар Қытайдан көтерме корпоративтік сыйлықтар мен бизнес-кәдесыйлар: іріктеу, үлгілер, тираж және Қазақстан бойынша жеткізу.",
+   "en": "Wholesale corporate gifts and business souvenirs from China with your logo: selection, samples, production and delivery across Kazakhstan."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Решения для компаний",
+     "kk": "Компанияларға арналған шешімдер",
+     "en": "Solutions for companies"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Готовые позиции",
+       "kk": "Дайын позициялар",
+       "en": "Ready-made items"
+      },
+      "p": {
+       "ru": "Подбор по бюджету, поводу и количеству.",
+       "kk": "Бюджетке, себепке және санға қарай іріктеу.",
+       "en": "Selection by budget, occasion and quantity."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Индивидуальные наборы",
+       "kk": "Жеке жиынтықтар",
+       "en": "Custom sets"
+      },
+      "p": {
+       "ru": "Комплектация и упаковка под вашу задачу.",
+       "kk": "Тапсырмаңызға сай жинақтау және қаптау.",
+       "en": "Assembly and packaging for your task."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Образцы",
+       "kk": "Үлгілер",
+       "en": "Samples"
+      },
+      "p": {
+       "ru": "Утверждаете образец до запуска тиража.",
+       "kk": "Тиражды іске қосқанға дейін үлгіні бекітесіз.",
+       "en": "You approve the sample before the run starts."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Логотип",
+       "kk": "Логотип",
+       "en": "Logo"
+      },
+      "p": {
+       "ru": "Нанесение логотипа компании подходящим способом.",
+       "kk": "Компания логотипін қолайлы тәсілмен түсіру.",
+       "en": "Applying the company logo using a suitable method."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "oem"
+   },
+   {
+    "kind": "faq",
+    "title": {
+     "ru": "Частые вопросы",
+     "kk": "Жиі қойылатын сұрақтар",
+     "en": "Frequently asked questions"
+    },
+    "items": [
+     [
+      {
+       "ru": "Как быстро вы рассчитаете стоимость?",
+       "kk": "Құнын қаншалықты тез есептейсіздер?",
+       "en": "How quickly will you calculate the cost?"
+      },
+      {
+       "ru": "Предварительный расчёт готовим после получения заявки: нужны описание задачи, количество и желаемые сроки. Точные сроки назовёт менеджер при обсуждении.",
+       "kk": "Алдын ала есептеуді өтінім алғаннан кейін дайындаймыз: тапсырма сипаттамасы, саны және қалаған мерзімі қажет. Нақты мерзімді менеджер талқылау кезінде айтады.",
+       "en": "We prepare a preliminary estimate after receiving your request: we need a task description, quantity and desired timeline. The manager will name exact deadlines during discussion."
+      }
+     ],
+     [
+      {
+       "ru": "Работаете ли вы по всему Казахстану?",
+       "kk": "Бүкіл Қазақстан бойынша жұмыс істейсіздер ме?",
+       "en": "Do you work across all of Kazakhstan?"
+      },
+      {
+       "ru": "Да, организуем поставки с доставкой в Алматы и другие регионы Казахстана.",
+       "kk": "Иә, Алматыға және Қазақстанның басқа өңірлеріне жеткізумен жабдықтауды ұйымдастырамыз.",
+       "en": "Yes, we organize supply with delivery to Almaty and other regions of Kazakhstan."
+      }
+     ],
+     [
+      {
+       "ru": "Можно ли заказать товар под своим брендом?",
+       "kk": "Тауарды өз брендім астында тапсырыс беруге бола ма?",
+       "en": "Can I order products under my own brand?"
+      },
+      {
+       "ru": "Да. Мы организуем OEM-производство и создание СТМ: от подбора завода до поставки готовой партии. Подробности на странице «OEM и СТМ».",
+       "kk": "Иә. OEM-өндірісті және СТМ жасауды ұйымдастырамыз: зауытты таңдаудан дайын партияны жеткізуге дейін. Толығырақ «OEM және СТМ» бетінде.",
+       "en": "Yes. We organize OEM manufacturing and private label creation: from choosing a factory to delivering the finished batch. Details are on the \"OEM and Private Label\" page."
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "also",
+    "title": {
+     "ru": "Смотрите также",
+     "kk": "Сондай-ақ қараңыз",
+     "en": "See also"
+    },
+    "links": [
+     [
+      {
+       "ru": "/services/oem-private-label/",
+       "kk": "/kk/services/oem-private-label/",
+       "en": "/en/services/oem-private-label/"
+      },
+      {
+       "ru": "OEM и СТМ",
+       "kk": "OEM және СТМ",
+       "en": "OEM and Private Label"
+      }
+     ],
+     [
+      {
+       "ru": "/services/quality-control/",
+       "kk": "/kk/services/quality-control/",
+       "en": "/en/services/quality-control/"
+      },
+      {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      }
+     ],
+     [
+      {
+       "ru": "/services/china-logistics/",
+       "kk": "/kk/services/china-logistics/",
+       "en": "/en/services/china-logistics/"
+      },
+      {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      }
+     ]
+    ]
+   }
+  ],
+  "crumb": {
+   "ru": "Корпоративные подарки оптом из Китая",
+   "kk": "Қытайдан көтерме корпоративтік сыйлықтар",
+   "en": "Wholesale corporate gifts from China"
+  },
+  "eyebrow": {
+   "ru": "Подарки и мерч",
+   "kk": "Сыйлықтар және мерч",
+   "en": "Gifts and merch"
+  },
+  "h1": {
+   "ru": "Корпоративные подарки оптом из Китая",
+   "kk": "Қытайдан көтерме корпоративтік сыйлықтар",
+   "en": "Wholesale corporate gifts from China"
+  },
+  "lead": {
+   "ru": "Подбираем и производим корпоративные подарки для компаний и госорганизаций: готовые решения и индивидуальные наборы.",
+   "kk": "Компаниялар мен мемлекеттік ұйымдарға корпоративтік сыйлықтарды іріктейміз және шығарамыз: дайын шешімдер мен жеке жиынтықтар.",
+   "en": "We select and produce corporate gifts for companies and government organizations: ready-made solutions and custom sets."
+  }
+ },
+ "branded-products": {
+  "title": {
+   "ru": "Брендирование продукции и нанесение логотипа | PROVANTRA",
+   "kk": "Өнімді брендтеу және логотип түсіру | PROVANTRA",
+   "en": "Product branding and logo application | PROVANTRA"
+  },
+  "desc": {
+   "ru": "Брендирование продукции в Китае: нанесение логотипа, фирменная упаковка, мерч и тиражи под ваш бренд с доставкой в Казахстан.",
+   "kk": "Қытайда өнімді брендтеу: логотип түсіру, фирмалық қаптама, мерч және брендіңізге арналған тираждар, Қазақстанға жеткізумен.",
+   "en": "Product branding in China: logo application, branded packaging, merch and runs under your brand with delivery to Kazakhstan."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Этапы брендирования",
+     "kk": "Брендтеу кезеңдері",
+     "en": "Branding stages"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Макет",
+       "kk": "Макет",
+       "en": "Layout"
+      },
+      "p": {
+       "ru": "Готовим материалы под требования производства.",
+       "kk": "Материалдарды өндіріс талаптарына сай дайындаймыз.",
+       "en": "We prepare materials to production requirements."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Способ нанесения",
+       "kk": "Түсіру тәсілі",
+       "en": "Application method"
+      },
+      "p": {
+       "ru": "Подбираем технологию под материал и тираж.",
+       "kk": "Технологияны материал мен тиражға сай таңдаймыз.",
+       "en": "We choose the technology for the material and run size."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Образец",
+       "kk": "Үлгі",
+       "en": "Sample"
+      },
+      "p": {
+       "ru": "Согласуете образец до серии.",
+       "kk": "Серияға дейін үлгіні келісесіз.",
+       "en": "You approve the sample before the run."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Тираж и контроль",
+       "kk": "Тираж және бақылау",
+       "en": "Run and control"
+      },
+      "p": {
+       "ru": "Запускаем партию и проверяем качество.",
+       "kk": "Партияны іске қосамыз және сапаны тексереміз.",
+       "en": "We launch the batch and check quality."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "oem"
+   },
+   {
+    "kind": "faq",
+    "title": {
+     "ru": "Частые вопросы",
+     "kk": "Жиі қойылатын сұрақтар",
+     "en": "Frequently asked questions"
+    },
+    "items": [
+     [
+      {
+       "ru": "Как быстро вы рассчитаете стоимость?",
+       "kk": "Құнын қаншалықты тез есептейсіздер?",
+       "en": "How quickly will you calculate the cost?"
+      },
+      {
+       "ru": "Предварительный расчёт готовим после получения заявки: нужны описание задачи, количество и желаемые сроки. Точные сроки назовёт менеджер при обсуждении.",
+       "kk": "Алдын ала есептеуді өтінім алғаннан кейін дайындаймыз: тапсырма сипаттамасы, саны және қалаған мерзімі қажет. Нақты мерзімді менеджер талқылау кезінде айтады.",
+       "en": "We prepare a preliminary estimate after receiving your request: we need a task description, quantity and desired timeline. The manager will name exact deadlines during discussion."
+      }
+     ],
+     [
+      {
+       "ru": "Работаете ли вы по всему Казахстану?",
+       "kk": "Бүкіл Қазақстан бойынша жұмыс істейсіздер ме?",
+       "en": "Do you work across all of Kazakhstan?"
+      },
+      {
+       "ru": "Да, организуем поставки с доставкой в Алматы и другие регионы Казахстана.",
+       "kk": "Иә, Алматыға және Қазақстанның басқа өңірлеріне жеткізумен жабдықтауды ұйымдастырамыз.",
+       "en": "Yes, we organize supply with delivery to Almaty and other regions of Kazakhstan."
+      }
+     ],
+     [
+      {
+       "ru": "Можно ли заказать товар под своим брендом?",
+       "kk": "Тауарды өз брендім астында тапсырыс беруге бола ма?",
+       "en": "Can I order products under my own brand?"
+      },
+      {
+       "ru": "Да. Мы организуем OEM-производство и создание СТМ: от подбора завода до поставки готовой партии. Подробности на странице «OEM и СТМ».",
+       "kk": "Иә. OEM-өндірісті және СТМ жасауды ұйымдастырамыз: зауытты таңдаудан дайын партияны жеткізуге дейін. Толығырақ «OEM және СТМ» бетінде.",
+       "en": "Yes. We organize OEM manufacturing and private label creation: from choosing a factory to delivering the finished batch. Details are on the \"OEM and Private Label\" page."
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "also",
+    "title": {
+     "ru": "Смотрите также",
+     "kk": "Сондай-ақ қараңыз",
+     "en": "See also"
+    },
+    "links": [
+     [
+      {
+       "ru": "/services/oem-private-label/",
+       "kk": "/kk/services/oem-private-label/",
+       "en": "/en/services/oem-private-label/"
+      },
+      {
+       "ru": "OEM и СТМ",
+       "kk": "OEM және СТМ",
+       "en": "OEM and Private Label"
+      }
+     ],
+     [
+      {
+       "ru": "/services/quality-control/",
+       "kk": "/kk/services/quality-control/",
+       "en": "/en/services/quality-control/"
+      },
+      {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      }
+     ],
+     [
+      {
+       "ru": "/services/china-logistics/",
+       "kk": "/kk/services/china-logistics/",
+       "en": "/en/services/china-logistics/"
+      },
+      {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      }
+     ]
+    ]
+   }
+  ],
+  "crumb": {
+   "ru": "Брендирование продукции и нанесение логотипа",
+   "kk": "Өнімді брендтеу және логотип түсіру",
+   "en": "Product branding and logo application"
+  },
+  "eyebrow": {
+   "ru": "Брендирование",
+   "kk": "Брендтеу",
+   "en": "Branding"
+  },
+  "h1": {
+   "ru": "Брендированная продукция и нанесение логотипа",
+   "kk": "Брендтелген өнім және логотип түсіру",
+   "en": "Branded products and logo application"
+  },
+  "lead": {
+   "ru": "Процесс брендирования: макет, способ нанесения, образец, тираж и контроль качества.",
+   "kk": "Брендтеу процесі: макет, түсіру тәсілі, үлгі, тираж және сапа бақылауы.",
+   "en": "The branding process: layout, application method, sample, production run and quality control."
+  }
+ },
+ "china-logistics": {
+  "title": {
+   "ru": "Доставка грузов из Китая в Казахстан | PROVANTRA",
+   "kk": "Қытайдан Қазақстанға жүк жеткізу | PROVANTRA",
+   "en": "Cargo delivery from China to Kazakhstan | PROVANTRA"
+  },
+  "desc": {
+   "ru": "Доставка грузов из Китая в Казахстан для бизнеса: организация перевозки, сопровождение и доставка в Алматы и регионы.",
+   "kk": "Бизнеске арналған Қытайдан Қазақстанға жүк жеткізу: тасымалды ұйымдастыру, сүйемелдеу және Алматыға мен өңірлерге жеткізу.",
+   "en": "Cargo delivery from China to Kazakhstan for business: organizing transport, support and delivery to Almaty and the regions."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Что входит",
+     "kk": "Не кіреді",
+     "en": "What is included"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Консолидация и отправка",
+       "kk": "Біріктіру және жөнелту",
+       "en": "Consolidation and shipping"
+      },
+      "p": {
+       "ru": "Собираем груз у поставщиков.",
+       "kk": "Жүкті жеткізушілерден жинаймыз.",
+       "en": "We collect cargo from suppliers."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Выбор маршрута",
+       "kk": "Бағытты таңдау",
+       "en": "Route selection"
+      },
+      "p": {
+       "ru": "Подбираем вариант доставки под сроки и бюджет.",
+       "kk": "Жеткізу нұсқасын мерзім мен бюджетке сай таңдаймыз.",
+       "en": "We choose a delivery option to fit your timeline and budget."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Сопровождение",
+       "kk": "Сүйемелдеу",
+       "en": "Tracking and support"
+      },
+      "p": {
+       "ru": "Информируем о статусе груза.",
+       "kk": "Жүк мәртебесі туралы хабарлаймыз.",
+       "en": "We keep you informed of the cargo status."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Доставка по Казахстану",
+       "kk": "Қазақстан бойынша жеткізу",
+       "en": "Delivery across Kazakhstan"
+      },
+      "p": {
+       "ru": "Алматы и другие регионы.",
+       "kk": "Алматы және басқа өңірлер.",
+       "en": "Almaty and other regions."
+      },
+      "href": null
+     }
+    ],
+    "notes": [
+     {
+      "pre": {
+       "ru": "Подробнее о маршрутах и сроках — в разделе",
+       "kk": "Бағыттар мен мерзімдер туралы толығырақ —",
+       "en": "More on routes and timelines — in the section"
+      },
+      "link": {
+       "ru": "«Доставка»",
+       "kk": "«Жеткізу»",
+       "en": "\"Delivery\""
+      },
+      "href": "/#route",
+      "post": {
+       "ru": "на главной.",
+       "kk": "басты беттегі бөлімде.",
+       "en": "on the home page."
+      }
+     }
+    ]
+   },
+   {
+    "kind": "oem"
+   },
+   {
+    "kind": "faq",
+    "title": {
+     "ru": "Частые вопросы",
+     "kk": "Жиі қойылатын сұрақтар",
+     "en": "Frequently asked questions"
+    },
+    "items": [
+     [
+      {
+       "ru": "Как быстро вы рассчитаете стоимость?",
+       "kk": "Құнын қаншалықты тез есептейсіздер?",
+       "en": "How quickly will you calculate the cost?"
+      },
+      {
+       "ru": "Предварительный расчёт готовим после получения заявки: нужны описание задачи, количество и желаемые сроки. Точные сроки назовёт менеджер при обсуждении.",
+       "kk": "Алдын ала есептеуді өтінім алғаннан кейін дайындаймыз: тапсырма сипаттамасы, саны және қалаған мерзімі қажет. Нақты мерзімді менеджер талқылау кезінде айтады.",
+       "en": "We prepare a preliminary estimate after receiving your request: we need a task description, quantity and desired timeline. The manager will name exact deadlines during discussion."
+      }
+     ],
+     [
+      {
+       "ru": "Работаете ли вы по всему Казахстану?",
+       "kk": "Бүкіл Қазақстан бойынша жұмыс істейсіздер ме?",
+       "en": "Do you work across all of Kazakhstan?"
+      },
+      {
+       "ru": "Да, организуем поставки с доставкой в Алматы и другие регионы Казахстана.",
+       "kk": "Иә, Алматыға және Қазақстанның басқа өңірлеріне жеткізумен жабдықтауды ұйымдастырамыз.",
+       "en": "Yes, we organize supply with delivery to Almaty and other regions of Kazakhstan."
+      }
+     ],
+     [
+      {
+       "ru": "Можно ли заказать товар под своим брендом?",
+       "kk": "Тауарды өз брендім астында тапсырыс беруге бола ма?",
+       "en": "Can I order products under my own brand?"
+      },
+      {
+       "ru": "Да. Мы организуем OEM-производство и создание СТМ: от подбора завода до поставки готовой партии. Подробности на странице «OEM и СТМ».",
+       "kk": "Иә. OEM-өндірісті және СТМ жасауды ұйымдастырамыз: зауытты таңдаудан дайын партияны жеткізуге дейін. Толығырақ «OEM және СТМ» бетінде.",
+       "en": "Yes. We organize OEM manufacturing and private label creation: from choosing a factory to delivering the finished batch. Details are on the \"OEM and Private Label\" page."
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "also",
+    "title": {
+     "ru": "Смотрите также",
+     "kk": "Сондай-ақ қараңыз",
+     "en": "See also"
+    },
+    "links": [
+     [
+      {
+       "ru": "/services/oem-private-label/",
+       "kk": "/kk/services/oem-private-label/",
+       "en": "/en/services/oem-private-label/"
+      },
+      {
+       "ru": "OEM и СТМ",
+       "kk": "OEM және СТМ",
+       "en": "OEM and Private Label"
+      }
+     ],
+     [
+      {
+       "ru": "/services/quality-control/",
+       "kk": "/kk/services/quality-control/",
+       "en": "/en/services/quality-control/"
+      },
+      {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      }
+     ],
+     [
+      {
+       "ru": "/services/china-logistics/",
+       "kk": "/kk/services/china-logistics/",
+       "en": "/en/services/china-logistics/"
+      },
+      {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      }
+     ]
+    ]
+   }
+  ],
+  "crumb": {
+   "ru": "Доставка грузов из Китая в Казахстан",
+   "kk": "Қытайдан Қазақстанға жүк жеткізу",
+   "en": "Cargo delivery from China to Kazakhstan"
+  },
+  "eyebrow": {
+   "ru": "Логистика",
+   "kk": "Логистика",
+   "en": "Logistics"
+  },
+  "h1": {
+   "ru": "Логистика и доставка из Китая в Казахстан",
+   "kk": "Қытайдан Қазақстанға логистика және жеткізу",
+   "en": "Logistics and delivery from China to Kazakhstan"
+  },
+  "lead": {
+   "ru": "Организуем доставку партии от производителя в Китае до адреса в Казахстане.",
+   "kk": "Партияны Қытайдағы өндірушіден Қазақстандағы мекенжайға дейін жеткізуді ұйымдастырамыз.",
+   "en": "We organize delivery of the batch from the manufacturer in China to your address in Kazakhstan."
+  }
+ },
+ "quality-control": {
+  "title": {
+   "ru": "Контроль качества товаров в Китае | PROVANTRA",
+   "kk": "Қытайдағы тауарлар сапасын бақылау | PROVANTRA",
+   "en": "Quality control of goods in China | PROVANTRA"
+  },
+  "desc": {
+   "ru": "Контроль качества в Китае до отгрузки: проверка партии, образцов и производства для заказчиков из Казахстана.",
+   "kk": "Жөнелтуге дейін Қытайдағы сапа бақылауы: Қазақстандағы тапсырыс берушілерге партияны, үлгілерді және өндірісті тексеру.",
+   "en": "Quality control in China before shipment: inspection of batches, samples and production for customers from Kazakhstan."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "Что проверяем",
+     "kk": "Нені тексереміз",
+     "en": "What we check"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Образцы",
+       "kk": "Үлгілер",
+       "en": "Samples"
+      },
+      "p": {
+       "ru": "Соответствие эталону и ТЗ.",
+       "kk": "Эталонға және ТТ-ға сәйкестік.",
+       "en": "Conformity to the reference and specification."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Производство",
+       "kk": "Өндіріс",
+       "en": "Production"
+      },
+      "p": {
+       "ru": "Контроль в процессе выпуска серии.",
+       "kk": "Серия шығару барысындағы бақылау.",
+       "en": "Control during the production run."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Готовая партия",
+       "kk": "Дайын партия",
+       "en": "Finished batch"
+      },
+      "p": {
+       "ru": "Проверка перед отгрузкой.",
+       "kk": "Жөнелтер алдындағы тексеру.",
+       "en": "Check before shipment."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Отчёт",
+       "kk": "Есеп",
+       "en": "Report"
+      },
+      "p": {
+       "ru": "Передаём результаты проверки.",
+       "kk": "Тексеру нәтижелерін береміз.",
+       "en": "We provide the inspection results."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "oem"
+   },
+   {
+    "kind": "faq",
+    "title": {
+     "ru": "Частые вопросы",
+     "kk": "Жиі қойылатын сұрақтар",
+     "en": "Frequently asked questions"
+    },
+    "items": [
+     [
+      {
+       "ru": "Как быстро вы рассчитаете стоимость?",
+       "kk": "Құнын қаншалықты тез есептейсіздер?",
+       "en": "How quickly will you calculate the cost?"
+      },
+      {
+       "ru": "Предварительный расчёт готовим после получения заявки: нужны описание задачи, количество и желаемые сроки. Точные сроки назовёт менеджер при обсуждении.",
+       "kk": "Алдын ала есептеуді өтінім алғаннан кейін дайындаймыз: тапсырма сипаттамасы, саны және қалаған мерзімі қажет. Нақты мерзімді менеджер талқылау кезінде айтады.",
+       "en": "We prepare a preliminary estimate after receiving your request: we need a task description, quantity and desired timeline. The manager will name exact deadlines during discussion."
+      }
+     ],
+     [
+      {
+       "ru": "Работаете ли вы по всему Казахстану?",
+       "kk": "Бүкіл Қазақстан бойынша жұмыс істейсіздер ме?",
+       "en": "Do you work across all of Kazakhstan?"
+      },
+      {
+       "ru": "Да, организуем поставки с доставкой в Алматы и другие регионы Казахстана.",
+       "kk": "Иә, Алматыға және Қазақстанның басқа өңірлеріне жеткізумен жабдықтауды ұйымдастырамыз.",
+       "en": "Yes, we organize supply with delivery to Almaty and other regions of Kazakhstan."
+      }
+     ],
+     [
+      {
+       "ru": "Можно ли заказать товар под своим брендом?",
+       "kk": "Тауарды өз брендім астында тапсырыс беруге бола ма?",
+       "en": "Can I order products under my own brand?"
+      },
+      {
+       "ru": "Да. Мы организуем OEM-производство и создание СТМ: от подбора завода до поставки готовой партии. Подробности на странице «OEM и СТМ».",
+       "kk": "Иә. OEM-өндірісті және СТМ жасауды ұйымдастырамыз: зауытты таңдаудан дайын партияны жеткізуге дейін. Толығырақ «OEM және СТМ» бетінде.",
+       "en": "Yes. We organize OEM manufacturing and private label creation: from choosing a factory to delivering the finished batch. Details are on the \"OEM and Private Label\" page."
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "also",
+    "title": {
+     "ru": "Смотрите также",
+     "kk": "Сондай-ақ қараңыз",
+     "en": "See also"
+    },
+    "links": [
+     [
+      {
+       "ru": "/services/oem-private-label/",
+       "kk": "/kk/services/oem-private-label/",
+       "en": "/en/services/oem-private-label/"
+      },
+      {
+       "ru": "OEM и СТМ",
+       "kk": "OEM және СТМ",
+       "en": "OEM and Private Label"
+      }
+     ],
+     [
+      {
+       "ru": "/services/quality-control/",
+       "kk": "/kk/services/quality-control/",
+       "en": "/en/services/quality-control/"
+      },
+      {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      }
+     ],
+     [
+      {
+       "ru": "/services/china-logistics/",
+       "kk": "/kk/services/china-logistics/",
+       "en": "/en/services/china-logistics/"
+      },
+      {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      }
+     ]
+    ]
+   }
+  ],
+  "crumb": {
+   "ru": "Контроль качества товаров в Китае",
+   "kk": "Қытайдағы тауарлар сапасын бақылау",
+   "en": "Quality control of goods in China"
+  },
+  "eyebrow": {
+   "ru": "Качество",
+   "kk": "Сапа",
+   "en": "Quality"
+  },
+  "h1": {
+   "ru": "Контроль качества товаров в Китае",
+   "kk": "Қытайдағы тауарлар сапасын бақылау",
+   "en": "Quality control of goods in China"
+  },
+  "lead": {
+   "ru": "Проверяем продукцию в Китае до отправки, чтобы вы получили товар, соответствующий согласованной спецификации.",
+   "kk": "Өнімді Қытайда жөнелтуге дейін тексереміз, сонда сіз келісілген спецификацияға сай тауар аласыз.",
+   "en": "We inspect products in China before shipping so that you receive goods that match the agreed specification."
+  }
+ },
+ "customs-certification": {
+  "title": {
+   "ru": "Таможенное оформление и сертификация товаров из Китая | PROVANTRA",
+   "kk": "Қытайдан келген тауарларды кедендік рәсімдеу және сертификаттау | PROVANTRA",
+   "en": "Customs clearance and certification of goods from China | PROVANTRA"
+  },
+  "desc": {
+   "ru": "Таможенное оформление и сертификация товаров из Китая для Казахстана и ЕАЭС: консультация и сопровождение документов.",
+   "kk": "Қазақстан мен ЕАЭО үшін Қытайдан келген тауарларды кедендік рәсімдеу және сертификаттау: кеңес беру және құжаттарды сүйемелдеу.",
+   "en": "Customs clearance and certification of goods from China for Kazakhstan and the EAEU: consultation and document support."
+  },
+  "sections": [
+   {
+    "kind": "cards",
+    "title": {
+     "ru": "С чем помогаем",
+     "kk": "Неге көмектесеміз",
+     "en": "What we help with"
+    },
+    "items": [
+     {
+      "t": {
+       "ru": "Консультация",
+       "kk": "Кеңес беру",
+       "en": "Consultation"
+      },
+      "p": {
+       "ru": "Какие требования применимы к вашему товару.",
+       "kk": "Тауарыңызға қандай талаптар қолданылады.",
+       "en": "Which requirements apply to your product."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Документы",
+       "kk": "Құжаттар",
+       "en": "Documents"
+      },
+      "p": {
+       "ru": "Подготовка и сопровождение пакета документов.",
+       "kk": "Құжаттар пакетін дайындау және сүйемелдеу.",
+       "en": "Preparing and supporting the document package."
+      },
+      "href": null
+     },
+     {
+      "t": {
+       "ru": "Сертификация",
+       "kk": "Сертификаттау",
+       "en": "Certification"
+      },
+      "p": {
+       "ru": "Организация необходимых процедур.",
+       "kk": "Қажетті рәсімдерді ұйымдастыру.",
+       "en": "Organizing the necessary procedures."
+      },
+      "href": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "kind": "faq",
+    "title": {
+     "ru": "Частые вопросы",
+     "kk": "Жиі қойылатын сұрақтар",
+     "en": "Frequently asked questions"
+    },
+    "items": [
+     [
+      {
+       "ru": "Как быстро вы рассчитаете стоимость?",
+       "kk": "Құнын қаншалықты тез есептейсіздер?",
+       "en": "How quickly will you calculate the cost?"
+      },
+      {
+       "ru": "Предварительный расчёт готовим после получения заявки: нужны описание задачи, количество и желаемые сроки. Точные сроки назовёт менеджер при обсуждении.",
+       "kk": "Алдын ала есептеуді өтінім алғаннан кейін дайындаймыз: тапсырма сипаттамасы, саны және қалаған мерзімі қажет. Нақты мерзімді менеджер талқылау кезінде айтады.",
+       "en": "We prepare a preliminary estimate after receiving your request: we need a task description, quantity and desired timeline. The manager will name exact deadlines during discussion."
+      }
+     ],
+     [
+      {
+       "ru": "Работаете ли вы по всему Казахстану?",
+       "kk": "Бүкіл Қазақстан бойынша жұмыс істейсіздер ме?",
+       "en": "Do you work across all of Kazakhstan?"
+      },
+      {
+       "ru": "Да, организуем поставки с доставкой в Алматы и другие регионы Казахстана.",
+       "kk": "Иә, Алматыға және Қазақстанның басқа өңірлеріне жеткізумен жабдықтауды ұйымдастырамыз.",
+       "en": "Yes, we organize supply with delivery to Almaty and other regions of Kazakhstan."
+      }
+     ],
+     [
+      {
+       "ru": "Можно ли заказать товар под своим брендом?",
+       "kk": "Тауарды өз брендім астында тапсырыс беруге бола ма?",
+       "en": "Can I order products under my own brand?"
+      },
+      {
+       "ru": "Да. Мы организуем OEM-производство и создание СТМ: от подбора завода до поставки готовой партии. Подробности на странице «OEM и СТМ».",
+       "kk": "Иә. OEM-өндірісті және СТМ жасауды ұйымдастырамыз: зауытты таңдаудан дайын партияны жеткізуге дейін. Толығырақ «OEM және СТМ» бетінде.",
+       "en": "Yes. We organize OEM manufacturing and private label creation: from choosing a factory to delivering the finished batch. Details are on the \"OEM and Private Label\" page."
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "also",
+    "title": {
+     "ru": "Смотрите также",
+     "kk": "Сондай-ақ қараңыз",
+     "en": "See also"
+    },
+    "links": [
+     [
+      {
+       "ru": "/services/oem-private-label/",
+       "kk": "/kk/services/oem-private-label/",
+       "en": "/en/services/oem-private-label/"
+      },
+      {
+       "ru": "OEM и СТМ",
+       "kk": "OEM және СТМ",
+       "en": "OEM and Private Label"
+      }
+     ],
+     [
+      {
+       "ru": "/services/quality-control/",
+       "kk": "/kk/services/quality-control/",
+       "en": "/en/services/quality-control/"
+      },
+      {
+       "ru": "Контроль качества",
+       "kk": "Сапа бақылауы",
+       "en": "Quality control"
+      }
+     ],
+     [
+      {
+       "ru": "/services/china-logistics/",
+       "kk": "/kk/services/china-logistics/",
+       "en": "/en/services/china-logistics/"
+      },
+      {
+       "ru": "Логистика",
+       "kk": "Логистика",
+       "en": "Logistics"
+      }
+     ]
+    ]
+   }
+  ],
+  "crumb": {
+   "ru": "Таможенное оформление и сертификация",
+   "kk": "Кедендік рәсімдеу және сертификаттау",
+   "en": "Customs clearance and certification"
+  },
+  "eyebrow": {
+   "ru": "Документы",
+   "kk": "Құжаттар",
+   "en": "Documents"
+  },
+  "h1": {
+   "ru": "Таможенное оформление и сертификация",
+   "kk": "Кедендік рәсімдеу және сертификаттау",
+   "en": "Customs clearance and certification"
+  },
+  "lead": {
+   "ru": "Подскажем, какие документы нужны на ваш товар, и поможем организовать оформление. Требования зависят от категории продукции.",
+   "kk": "Тауарыңызға қандай құжаттар қажет екенін айтамыз және рәсімдеуді ұйымдастыруға көмектесеміз. Талаптар өнім санатына байланысты.",
+   "en": "We will tell you which documents your product needs and help organize the process. Requirements depend on the product category."
+  }
+ }
+}
